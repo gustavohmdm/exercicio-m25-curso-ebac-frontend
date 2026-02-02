@@ -7,14 +7,15 @@ const notasDosAlunos = alunos.map((aluno, i) => ({
     nota: notas[i]
 }));
 
-// console.log(notasDosAlunos);
+// notasDosAlunos.forEach(function(alunosComNotaAZul) {
+//     if(alunosComNotaAZul.nota >= 6) {
+//         console.log(`${alunosComNotaAZul.nome} passou na matéria`)
+//     }
+// })
 
-function alunosComNotaAZul() {
-    for (let i= 0; i < notasDosAlunos.length; i++) {
-        if(notasDosAlunos[i].nota >= 6) {
-            console.log(`${notasDosAlunos[i].nome} passou na matéria`)
-        }
-    }
-}
+const alunosComNotaAzul = notasDosAlunos.filter((aluno) => {
+    return aluno.nota >= 6
+})
 
-alunosComNotaAZul();
+console.log(alunosComNotaAzul);
+

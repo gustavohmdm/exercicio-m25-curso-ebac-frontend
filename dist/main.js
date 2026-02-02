@@ -9,13 +9,13 @@ var notasDosAlunos = alunos.map(function (aluno, i) {
   };
 });
 
-// console.log(notasDosAlunos);
+// notasDosAlunos.forEach(function(alunosComNotaAZul) {
+//     if(alunosComNotaAZul.nota >= 6) {
+//         console.log(`${alunosComNotaAZul.nome} passou na matéria`)
+//     }
+// })
 
-function alunosComNotaAZul() {
-  for (var i = 0; i < notasDosAlunos.length; i++) {
-    if (notasDosAlunos[i].nota >= 6) {
-      console.log("".concat(notasDosAlunos[i].nome, " passou na mat\xE9ria"));
-    }
-  }
-}
-alunosComNotaAZul();
+var alunosComNotaAzul = notasDosAlunos.filter(function (aluno) {
+  return aluno.nota >= 6;
+});
+console.log(alunosComNotaAzul);
